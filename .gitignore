@@ -1,0 +1,15 @@
+# API keys
+.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Ignore image files in both folders, but keep folder structure via .gitkeep
+images/*
+!images/.gitkeep
+renamed images/*
+!renamed images/.gitkeep
